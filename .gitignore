@@ -1,0 +1,16 @@
+.packages/
+bin/
+obj/
+out/
+.vs/
+*.user
+*.suo
+*.bak
+*.log
+*.wav
+*.mp3
+*.zip
+*.exe
+*.dll
+Thumbs.db
+Desktop.ini
